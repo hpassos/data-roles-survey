@@ -1,0 +1,29 @@
+role_group,ai_use_level,n,base_n,share
+AI/ML engineer,No AI tools,15,270,0.05555555555555555
+AI/ML engineer,Coding assistants,109,270,0.40370370370370373
+AI/ML engineer,Agents or automated workflows,124,270,0.45925925925925926
+AI/ML engineer,Chat or internal tools only,22,270,0.08148148148148149
+All respondents,Coding assistants,7201,17464,0.41233394411360513
+All respondents,Chat or internal tools only,2774,17464,0.15884104443426478
+All respondents,Agents or automated workflows,4582,17464,0.2623683005038937
+All respondents,No AI tools,2907,17464,0.16645671094823636
+Data analyst,No AI tools,25,164,0.1524390243902439
+Data analyst,Agents or automated workflows,39,164,0.23780487804878048
+Data analyst,Chat or internal tools only,43,164,0.2621951219512195
+Data analyst,Coding assistants,57,164,0.3475609756097561
+Software developer,Chat or internal tools only,1404,10058,0.13959037582024258
+Software developer,Agents or automated workflows,2669,10058,0.2653609067409028
+Software developer,Coding assistants,4559,10058,0.4532710280373832
+Software developer,No AI tools,1426,10058,0.14177768940147145
+Data engineer,Chat or internal tools only,52,286,0.18181818181818182
+Data engineer,Agents or automated workflows,88,286,0.3076923076923077
+Data engineer,Coding assistants,110,286,0.38461538461538464
+Data engineer,No AI tools,36,286,0.1258741258741259
+Data scientist,No AI tools,24,199,0.12060301507537688
+Data scientist,Agents or automated workflows,51,199,0.2562814070351759
+Data scientist,Chat or internal tools only,36,199,0.18090452261306533
+Data scientist,Coding assistants,88,199,0.44221105527638194
+Other role,Agents or automated workflows,1607,6407,0.2508194162634618
+Other role,Chat or internal tools only,1204,6407,0.18791946308724833
+Other role,Coding assistants,2261,6407,0.35289527079756516
+Other role,No AI tools,1335,6407,0.20836584985172468

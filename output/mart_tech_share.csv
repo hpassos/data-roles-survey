@@ -1,0 +1,1100 @@
+role_group,category,tech,n,base_n,share,rank_in_group
+Data engineer,Database,PostgreSQL,130,224,0.5803571428571429,1
+Data engineer,Database,Microsoft SQL Server,83,224,0.3705357142857143,2
+Data engineer,Database,Databricks SQL,73,224,0.32589285714285715,3
+Data engineer,Database,DuckDB,66,224,0.29464285714285715,4
+Data engineer,Database,MySQL,65,224,0.29017857142857145,5
+Data engineer,Database,SQLite,65,224,0.29017857142857145,5
+Data engineer,Database,Snowflake,54,224,0.24107142857142858,7
+Data engineer,Database,BigQuery,53,224,0.23660714285714285,8
+Data engineer,Database,Redis,45,224,0.20089285714285715,9
+Data engineer,Database,MariaDB,40,224,0.17857142857142858,10
+Data engineer,Database,Elasticsearch,38,224,0.16964285714285715,11
+Data engineer,Database,MongoDB,37,224,0.16517857142857142,12
+Data engineer,Database,Oracle,32,224,0.14285714285714285,13
+Data engineer,Database,Dynamodb,26,224,0.11607142857142858,14
+Data engineer,Database,Amazon Redshift,23,224,0.10267857142857142,15
+Data engineer,Database,Microsoft Access,21,224,0.09375,16
+Data engineer,Database,Cosmos DB,18,224,0.08035714285714286,17
+Data engineer,Database,Clickhouse,17,224,0.07589285714285714,18
+Data engineer,Database,Supabase,15,224,0.06696428571428571,19
+Data engineer,Database,"Other, please specify",14,224,0.0625,20
+Data engineer,Database,InfluxDB,14,224,0.0625,20
+Data engineer,Database,Neo4J,12,224,0.05357142857142857,22
+Data engineer,Database,Cassandra,11,224,0.049107142857142856,23
+Data engineer,Database,H2,11,224,0.049107142857142856,23
+Data engineer,Database,Cloud Firestore,11,224,0.049107142857142856,23
+Data engineer,Database,IBM DB2,10,224,0.044642857142857144,26
+Data engineer,Database,Firebase Realtime Database,8,224,0.03571428571428571,27
+Data engineer,Database,Valkey,7,224,0.03125,28
+Data engineer,Database,Pocketbase,5,224,0.022321428571428572,29
+Data engineer,Database,Cockroachdb,5,224,0.022321428571428572,29
+Data engineer,Database,Datomic,4,224,0.017857142857142856,31
+Data scientist,LLM vendor,OpenAI,117,146,0.8013698630136986,1
+Data scientist,LLM vendor,Anthropic,105,146,0.7191780821917808,2
+Data scientist,LLM vendor,Google AI,86,146,0.589041095890411,3
+Data scientist,LLM vendor,Microsoft,53,146,0.363013698630137,4
+Data scientist,LLM vendor,DeepSeek,30,146,0.2054794520547945,5
+Data scientist,LLM vendor,Alibaba Qwen,27,146,0.18493150684931506,6
+Data scientist,LLM vendor,Mistral AI,25,146,0.17123287671232876,7
+Data scientist,LLM vendor,xAI,16,146,0.1095890410958904,8
+Data scientist,LLM vendor,Meta AI,12,146,0.0821917808219178,9
+Data scientist,LLM vendor,Databricks (DBRX),11,146,0.07534246575342465,10
+Data scientist,LLM vendor,Snowflake,10,146,0.0684931506849315,11
+Data scientist,LLM vendor,Moonshot AI,7,146,0.04794520547945205,12
+Data scientist,LLM vendor,Zhipu AI,6,146,0.0410958904109589,13
+Data scientist,LLM vendor,"Other, please specify",6,146,0.0410958904109589,13
+Data scientist,LLM vendor,Cohere,2,146,0.0136986301369863,15
+Data scientist,LLM vendor,Voyage AI (MongoDB),2,146,0.0136986301369863,15
+Data scientist,LLM vendor,Stability AI,1,146,0.00684931506849315,17
+Data scientist,LLM vendor,Cascade,1,146,0.00684931506849315,17
+All respondents,LLM vendor,Anthropic,8869,11637,0.7621380080776833,1
+All respondents,LLM vendor,OpenAI,8833,11637,0.7590444272578843,2
+All respondents,LLM vendor,Google AI,6483,11637,0.557102345965455,3
+All respondents,LLM vendor,Microsoft,3142,11637,0.2700008593280055,4
+All respondents,LLM vendor,DeepSeek,2251,11637,0.1934347340379823,5
+All respondents,LLM vendor,Alibaba Qwen,1203,11637,0.10337715906161382,6
+All respondents,LLM vendor,Mistral AI,1162,11637,0.09985391423906505,7
+All respondents,LLM vendor,xAI,895,11637,0.07690985649222308,8
+All respondents,LLM vendor,Meta AI,754,11637,0.06479333161467732,9
+All respondents,LLM vendor,"Other, please specify",475,11637,0.04081808026123571,10
+All respondents,LLM vendor,Moonshot AI,466,11637,0.040044685056285986,11
+All respondents,LLM vendor,Zhipu AI,263,11637,0.02260032654464209,12
+All respondents,LLM vendor,Snowflake,234,11637,0.020108275328692964,13
+All respondents,LLM vendor,Databricks (DBRX),194,11637,0.016670963306694164,14
+All respondents,LLM vendor,Black Forest Labs,120,11637,0.010311936065996391,15
+All respondents,LLM vendor,Cohere,112,11637,0.009624473661596631,16
+All respondents,LLM vendor,Stability AI,102,11637,0.008765145656096932,17
+All respondents,LLM vendor,Voyage AI (MongoDB),92,11637,0.007905817650597233,18
+All respondents,LLM vendor,Cascade,82,11637,0.007046489645097534,19
+All respondents,LLM vendor,01.AI,56,11637,0.004812236830798316,20
+All respondents,LLM vendor,Luel,41,11637,0.003523244822548767,21
+All respondents,LLM vendor,Guide Labs,39,11637,0.003351379221448827,22
+All respondents,LLM vendor,Reka,39,11637,0.003351379221448827,22
+Software developer,Language,JavaScript,5470,8177,0.6689494924789042,1
+Software developer,Language,SQL,5027,8177,0.6147731441849089,2
+Software developer,Language,HTML/CSS,5011,8177,0.6128164363458481,3
+Software developer,Language,Python,4142,8177,0.5065427418368594,4
+Software developer,Language,TypeScript,4093,8177,0.5005503240797359,5
+Software developer,Language,Bash/Shell (all shells),4023,8177,0.49198972728384494,6
+Software developer,Language,"C#",2500,8177,0.3057355998532469,7
+Software developer,Language,Java,2266,8177,0.277118747706983,8
+Software developer,Language,PowerShell,1966,8177,0.24043047572459336,9
+Software developer,Language,C++,1815,8177,0.22196404549345725,10
+Software developer,Language,PHP,1554,8177,0.19004524886877827,11
+Software developer,Language,C,1534,8177,0.1875993640699523,12
+Software developer,Language,Rust,1362,8177,0.16656475480004893,13
+Software developer,Language,Go,1268,8177,0.15506909624556683,14
+Software developer,Language,Kotlin,984,8177,0.12033753210223798,15
+Software developer,Language,Lua,687,8177,0.08401614283967225,16
+Software developer,Language,Ruby,527,8177,0.06444906444906445,17
+Software developer,Language,Swift,503,8177,0.06151400269047328,18
+Software developer,Language,Assembly,458,8177,0.05601076189311483,19
+Software developer,Language,Dart,429,8177,0.05246422893481717,20
+Software developer,Language,"Other, please specify",388,8177,0.04745016509722392,21
+Software developer,Language,Groovy,315,8177,0.03852268558150911,22
+Software developer,Language,Nix,305,8177,0.037299743182096126,23
+Software developer,Language,Visual Basic (.Net),304,8177,0.03717744894215482,24
+Software developer,Language,GDScript,288,8177,0.03522074110309405,25
+Software developer,Language,Perl,253,8177,0.030940442705148587,26
+Software developer,Language,VBA,224,8177,0.027393909746850922,27
+Software developer,Language,Elixir,208,8177,0.025437201907790145,28
+Software developer,Language,Zig,201,8177,0.024581142228201052,29
+Software developer,Language,Objective-C,200,8177,0.024458847988259754,30
+Software developer,Language,MATLAB,168,8177,0.020545432310138192,31
+Software developer,Language,R,166,8177,0.020300843830255596,32
+Software developer,Language,Delphi,151,8177,0.018466430231136113,33
+Software developer,Language,Lisp,141,8177,0.017243487831723126,34
+Software developer,Language,Scala,138,8177,0.01687660511189923,35
+Software developer,Language,MicroPython,131,8177,0.01602054543231014,36
+Software developer,Language,Haskell,119,8177,0.014553014553014554,37
+Software developer,Language,Erlang,105,8177,0.01284089519383637,38
+Software developer,Language,Clojure,80,8177,0.0097835391953039,39
+Software developer,Language,"F#",76,8177,0.009294362235538705,40
+Software developer,Language,Gleam,71,8177,0.008682891035832212,41
+Software developer,Language,Fortran,60,8177,0.007337654396477926,42
+Software developer,Language,Julia,57,8177,0.006970771676654029,43
+Software developer,Language,Ada,53,8177,0.006481594716888834,44
+Software developer,Language,COBOL,48,8177,0.005870123517182341,45
+Software developer,Language,OCaml,46,8177,0.005625535037299743,46
+Software developer,Language,Solidity,40,8177,0.00489176959765195,47
+Software developer,Language,Prolog,40,8177,0.00489176959765195,47
+Software developer,Language,Mojo,22,8177,0.002690473278708573,49
+Software developer,Cloud and tooling,Docker / Docker Compose,3900,6450,0.6046511627906976,1
+Software developer,Cloud and tooling,npm,3784,6450,0.5866666666666667,2
+Software developer,Cloud and tooling,Amazon Web Services (AWS),2740,6450,0.4248062015503876,3
+Software developer,Cloud and tooling,pip,2398,6450,0.3717829457364341,4
+Software developer,Cloud and tooling,Vite,2033,6450,0.31519379844961243,5
+Software developer,Cloud and tooling,Homebrew,1786,6450,0.27689922480620155,6
+Software developer,Cloud and tooling,Kubernetes,1645,6450,0.25503875968992246,7
+Software developer,Cloud and tooling,Microsoft Azure,1596,6450,0.2474418604651163,8
+Software developer,Cloud and tooling,Cloudflare,1530,6450,0.2372093023255814,9
+Software developer,Cloud and tooling,Google Cloud,1453,6450,0.22527131782945736,10
+Software developer,Cloud and tooling,NuGet,1365,6450,0.2116279069767442,11
+Software developer,Cloud and tooling,Make,1353,6450,0.20976744186046511,12
+Software developer,Cloud and tooling,pnpm,1332,6450,0.20651162790697675,13
+Software developer,Cloud and tooling,uv,1311,6450,0.20325581395348838,14
+Software developer,Cloud and tooling,Yarn,1207,6450,0.18713178294573643,15
+Software developer,Cloud and tooling,Webpack,1085,6450,0.1682170542635659,16
+Software developer,Cloud and tooling,Gradle,1057,6450,0.16387596899224807,17
+Software developer,Cloud and tooling,Terraform,1039,6450,0.16108527131782946,18
+Software developer,Cloud and tooling,Maven,1029,6450,0.15953488372093022,19
+Software developer,Cloud and tooling,Cargo,981,6450,0.15209302325581395,20
+Software developer,Cloud and tooling,APT,932,6450,0.14449612403100776,21
+Software developer,Cloud and tooling,CMake,858,6450,0.1330232558139535,22
+Software developer,Cloud and tooling,MSBuild,855,6450,0.1325581395348837,23
+Software developer,Cloud and tooling,Firebase,752,6450,0.11658914728682171,24
+Software developer,Cloud and tooling,Helm,746,6450,0.11565891472868217,25
+Software developer,Cloud and tooling,Podman,736,6450,0.11410852713178295,26
+Software developer,Cloud and tooling,Winget,716,6450,0.1110077519379845,27
+Software developer,Cloud and tooling,Vercel,707,6450,0.10961240310077519,28
+Software developer,Cloud and tooling,Composer,643,6450,0.09968992248062016,29
+Software developer,Cloud and tooling,DigitalOcean,627,6450,0.09720930232558139,30
+Software developer,Cloud and tooling,Ansible,615,6450,0.09534883720930233,31
+Software developer,Cloud and tooling,Chocolatey,584,6450,0.09054263565891472,32
+Software developer,Cloud and tooling,Bun,562,6450,0.08713178294573644,33
+Software developer,Cloud and tooling,Pacman,519,6450,0.08046511627906977,34
+Software developer,Cloud and tooling,Hetzner Cloud,503,6450,0.07798449612403101,35
+Software developer,Cloud and tooling,Supabase,438,6450,0.06790697674418604,36
+Software developer,Cloud and tooling,Poetry,383,6450,0.05937984496124031,37
+Software developer,Cloud and tooling,Netlify,361,6450,0.05596899224806202,38
+Software developer,Cloud and tooling,RubyGems / Bundler,327,6450,0.05069767441860465,39
+Software developer,Cloud and tooling,Nix,321,6450,0.04976744186046512,40
+Software developer,Cloud and tooling,Ninja,302,6450,0.04682170542635659,41
+Software developer,Cloud and tooling,Conda,278,6450,0.04310077519379845,42
+Software developer,Cloud and tooling,Rancher,272,6450,0.04217054263565891,43
+Software developer,Cloud and tooling,Heroku,236,6450,0.03658914728682171,44
+Software developer,Cloud and tooling,"Other, please specify",233,6450,0.03612403100775194,45
+Software developer,Cloud and tooling,Fly.io,207,6450,0.03209302325581395,46
+Software developer,Cloud and tooling,Render,200,6450,0.031007751937984496,47
+Software developer,Cloud and tooling,OVHcloud,182,6450,0.028217054263565893,48
+Software developer,Cloud and tooling,Bazel,164,6450,0.025426356589147287,49
+Software developer,Cloud and tooling,OpenTofu,163,6450,0.025271317829457365,50
+Software developer,Cloud and tooling,Railway,159,6450,0.024651162790697675,51
+Software developer,Cloud and tooling,OpenShift,158,6450,0.024496124031007753,52
+Software developer,Cloud and tooling,Oracle Cloud Infrastructure (OCI),135,6450,0.020930232558139535,53
+Software developer,Cloud and tooling,Pulumi,110,6450,0.017054263565891473,54
+Software developer,Cloud and tooling,Vultr,85,6450,0.01317829457364341,55
+Software developer,Cloud and tooling,Scaleway,73,6450,0.01131782945736434,56
+Software developer,Cloud and tooling,IBM Cloud,53,6450,0.008217054263565891,57
+AI/ML engineer,Database,PostgreSQL,127,180,0.7055555555555556,1
+AI/ML engineer,Database,SQLite,91,180,0.5055555555555555,2
+AI/ML engineer,Database,Redis,69,180,0.38333333333333336,3
+AI/ML engineer,Database,MySQL,63,180,0.35,4
+AI/ML engineer,Database,MongoDB,57,180,0.31666666666666665,5
+AI/ML engineer,Database,Microsoft SQL Server,35,180,0.19444444444444445,6
+AI/ML engineer,Database,Dynamodb,33,180,0.18333333333333332,7
+AI/ML engineer,Database,Elasticsearch,33,180,0.18333333333333332,7
+AI/ML engineer,Database,BigQuery,28,180,0.15555555555555556,9
+AI/ML engineer,Database,Databricks SQL,27,180,0.15,10
+AI/ML engineer,Database,DuckDB,26,180,0.14444444444444443,11
+AI/ML engineer,Database,MariaDB,26,180,0.14444444444444443,11
+AI/ML engineer,Database,Supabase,23,180,0.12777777777777777,13
+AI/ML engineer,Database,Oracle,18,180,0.1,14
+AI/ML engineer,Database,Neo4J,18,180,0.1,14
+AI/ML engineer,Database,Cosmos DB,17,180,0.09444444444444444,16
+AI/ML engineer,Database,Cloud Firestore,16,180,0.08888888888888889,17
+AI/ML engineer,Database,Snowflake,14,180,0.07777777777777778,18
+AI/ML engineer,Database,Clickhouse,13,180,0.07222222222222222,19
+AI/ML engineer,Database,"Other, please specify",13,180,0.07222222222222222,19
+AI/ML engineer,Database,Amazon Redshift,12,180,0.06666666666666667,21
+AI/ML engineer,Database,InfluxDB,11,180,0.06111111111111111,22
+AI/ML engineer,Database,Firebase Realtime Database,11,180,0.06111111111111111,22
+AI/ML engineer,Database,Cassandra,8,180,0.044444444444444446,24
+AI/ML engineer,Database,IBM DB2,7,180,0.03888888888888889,25
+AI/ML engineer,Database,Valkey,6,180,0.03333333333333333,26
+AI/ML engineer,Database,Microsoft Access,6,180,0.03333333333333333,26
+AI/ML engineer,Database,H2,5,180,0.027777777777777776,28
+AI/ML engineer,Database,Pocketbase,5,180,0.027777777777777776,28
+AI/ML engineer,Database,Datomic,2,180,0.011111111111111112,30
+AI/ML engineer,Database,Cockroachdb,2,180,0.011111111111111112,30
+Data scientist,Cloud and tooling,pip,81,120,0.675,1
+Data scientist,Cloud and tooling,uv,60,120,0.5,2
+Data scientist,Cloud and tooling,Docker / Docker Compose,58,120,0.48333333333333334,3
+Data scientist,Cloud and tooling,Google Cloud,42,120,0.35,4
+Data scientist,Cloud and tooling,Amazon Web Services (AWS),38,120,0.31666666666666665,5
+Data scientist,Cloud and tooling,Conda,37,120,0.30833333333333335,6
+Data scientist,Cloud and tooling,npm,36,120,0.3,7
+Data scientist,Cloud and tooling,Homebrew,29,120,0.24166666666666667,8
+Data scientist,Cloud and tooling,Microsoft Azure,28,120,0.23333333333333334,9
+Data scientist,Cloud and tooling,Make,26,120,0.21666666666666667,10
+Data scientist,Cloud and tooling,Poetry,21,120,0.175,11
+Data scientist,Cloud and tooling,Kubernetes,18,120,0.15,12
+Data scientist,Cloud and tooling,Vite,16,120,0.13333333333333333,13
+Data scientist,Cloud and tooling,Podman,16,120,0.13333333333333333,13
+Data scientist,Cloud and tooling,CMake,13,120,0.10833333333333334,15
+Data scientist,Cloud and tooling,Cloudflare,11,120,0.09166666666666666,16
+Data scientist,Cloud and tooling,APT,10,120,0.08333333333333333,17
+Data scientist,Cloud and tooling,Cargo,9,120,0.075,18
+Data scientist,Cloud and tooling,Chocolatey,8,120,0.06666666666666667,19
+Data scientist,Cloud and tooling,"Other, please specify",7,120,0.058333333333333334,20
+Data scientist,Cloud and tooling,Netlify,6,120,0.05,21
+Data scientist,Cloud and tooling,Gradle,6,120,0.05,21
+Data scientist,Cloud and tooling,Winget,6,120,0.05,21
+Data scientist,Cloud and tooling,Hetzner Cloud,6,120,0.05,21
+Data scientist,Cloud and tooling,Supabase,6,120,0.05,21
+Data scientist,Cloud and tooling,Rancher,5,120,0.041666666666666664,26
+Data scientist,Cloud and tooling,Vercel,5,120,0.041666666666666664,26
+Data scientist,Cloud and tooling,Terraform,5,120,0.041666666666666664,26
+Data scientist,Cloud and tooling,Pacman,5,120,0.041666666666666664,26
+Data scientist,Cloud and tooling,Firebase,5,120,0.041666666666666664,26
+Data scientist,Cloud and tooling,Maven,5,120,0.041666666666666664,26
+Data scientist,Cloud and tooling,Yarn,5,120,0.041666666666666664,26
+Data scientist,Cloud and tooling,pnpm,4,120,0.03333333333333333,33
+Data scientist,Cloud and tooling,Ninja,4,120,0.03333333333333333,33
+Data scientist,Cloud and tooling,OVHcloud,4,120,0.03333333333333333,33
+Data scientist,Cloud and tooling,MSBuild,4,120,0.03333333333333333,33
+Data scientist,Cloud and tooling,Ansible,4,120,0.03333333333333333,33
+Data scientist,Cloud and tooling,IBM Cloud,3,120,0.025,38
+Data scientist,Cloud and tooling,Nix,3,120,0.025,38
+Data scientist,Cloud and tooling,Bun,3,120,0.025,38
+Data scientist,Cloud and tooling,OpenShift,3,120,0.025,38
+Data scientist,Cloud and tooling,Heroku,3,120,0.025,38
+Data scientist,Cloud and tooling,Oracle Cloud Infrastructure (OCI),2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,NuGet,2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,Webpack,2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,RubyGems / Bundler,2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,Render,2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,Bazel,2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,DigitalOcean,2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,Helm,2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,Composer,2,120,0.016666666666666666,43
+Data scientist,Cloud and tooling,OpenTofu,1,120,0.008333333333333333,52
+Data scientist,Cloud and tooling,Railway,1,120,0.008333333333333333,52
+Data scientist,Cloud and tooling,Fly.io,1,120,0.008333333333333333,52
+Data scientist,Cloud and tooling,Scaleway,1,120,0.008333333333333333,52
+Other role,Language,Python,3379,4976,0.6790594855305466,1
+Other role,Language,JavaScript,2931,4976,0.5890273311897106,2
+Other role,Language,HTML/CSS,2862,4976,0.5751607717041801,3
+Other role,Language,Bash/Shell (all shells),2797,4976,0.5620980707395499,4
+Other role,Language,SQL,2681,4976,0.5387861736334405,5
+Other role,Language,TypeScript,1881,4976,0.3780144694533762,6
+Other role,Language,Java,1457,4976,0.2928054662379421,7
+Other role,Language,C++,1452,4976,0.29180064308681675,8
+Other role,Language,C,1401,4976,0.2815514469453376,9
+Other role,Language,PowerShell,1297,4976,0.26065112540192925,10
+Other role,Language,"C#",1204,4976,0.24196141479099678,11
+Other role,Language,Rust,1054,4976,0.21181672025723472,12
+Other role,Language,Go,956,4976,0.19212218649517684,13
+Other role,Language,PHP,860,4976,0.17282958199356913,14
+Other role,Language,Lua,562,4976,0.11294212218649517,15
+Other role,Language,Assembly,521,4976,0.10470257234726688,16
+Other role,Language,Kotlin,485,4976,0.09746784565916398,17
+Other role,Language,"Other, please specify",390,4976,0.07837620578778134,18
+Other role,Language,R,337,4976,0.0677250803858521,19
+Other role,Language,MATLAB,296,4976,0.0594855305466238,20
+Other role,Language,Swift,292,4976,0.058681672025723476,21
+Other role,Language,Nix,282,4976,0.05667202572347267,22
+Other role,Language,Ruby,263,4976,0.05285369774919614,23
+Other role,Language,GDScript,256,4976,0.05144694533762058,24
+Other role,Language,Perl,254,4976,0.05104501607717042,25
+Other role,Language,VBA,241,4976,0.048432475884244375,26
+Other role,Language,Dart,237,4976,0.047628617363344054,27
+Other role,Language,MicroPython,222,4976,0.044614147909967844,28
+Other role,Language,Visual Basic (.Net),220,4976,0.04421221864951769,29
+Other role,Language,Groovy,204,4976,0.0409967845659164,30
+Other role,Language,Lisp,199,4976,0.039991961414791,31
+Other role,Language,Haskell,188,4976,0.03778135048231511,32
+Other role,Language,Zig,173,4976,0.034766881028938906,33
+Other role,Language,Fortran,155,4976,0.03114951768488746,34
+Other role,Language,Objective-C,143,4976,0.028737942122186496,35
+Other role,Language,Elixir,140,4976,0.028135048231511254,36
+Other role,Language,Scala,134,4976,0.026929260450160773,37
+Other role,Language,Julia,128,4976,0.02572347266881029,38
+Other role,Language,Ada,103,4976,0.02069935691318328,39
+Other role,Language,Erlang,102,4976,0.0204983922829582,40
+Other role,Language,OCaml,102,4976,0.0204983922829582,40
+Other role,Language,Delphi,99,4976,0.019895498392282957,42
+Other role,Language,Clojure,94,4976,0.018890675241157555,43
+Other role,Language,Gleam,94,4976,0.018890675241157555,43
+Other role,Language,COBOL,87,4976,0.017483922829581992,45
+Other role,Language,"F#",85,4976,0.017081993569131832,46
+Other role,Language,Prolog,80,4976,0.01607717041800643,47
+Other role,Language,Solidity,68,4976,0.013665594855305467,48
+Other role,Language,Mojo,50,4976,0.01004823151125402,49
+Data analyst,Cloud and tooling,Amazon Web Services (AWS),36,98,0.3673469387755102,1
+Data analyst,Cloud and tooling,pip,34,98,0.3469387755102041,2
+Data analyst,Cloud and tooling,Docker / Docker Compose,32,98,0.32653061224489793,3
+Data analyst,Cloud and tooling,Google Cloud,32,98,0.32653061224489793,3
+Data analyst,Cloud and tooling,Microsoft Azure,29,98,0.29591836734693877,5
+Data analyst,Cloud and tooling,npm,26,98,0.2653061224489796,6
+Data analyst,Cloud and tooling,Homebrew,21,98,0.21428571428571427,7
+Data analyst,Cloud and tooling,Cloudflare,17,98,0.17346938775510204,8
+Data analyst,Cloud and tooling,uv,16,98,0.16326530612244897,9
+Data analyst,Cloud and tooling,Vite,13,98,0.1326530612244898,10
+Data analyst,Cloud and tooling,NuGet,12,98,0.12244897959183673,11
+Data analyst,Cloud and tooling,APT,11,98,0.11224489795918367,12
+Data analyst,Cloud and tooling,Podman,11,98,0.11224489795918367,12
+Data analyst,Cloud and tooling,Make,10,98,0.10204081632653061,14
+Data analyst,Cloud and tooling,Conda,10,98,0.10204081632653061,14
+Data analyst,Cloud and tooling,Winget,10,98,0.10204081632653061,14
+Data analyst,Cloud and tooling,Firebase,9,98,0.09183673469387756,17
+Data analyst,Cloud and tooling,Maven,7,98,0.07142857142857142,18
+Data analyst,Cloud and tooling,DigitalOcean,7,98,0.07142857142857142,18
+Data analyst,Cloud and tooling,Kubernetes,7,98,0.07142857142857142,18
+Data analyst,Cloud and tooling,Bun,6,98,0.061224489795918366,21
+Data analyst,Cloud and tooling,Gradle,6,98,0.061224489795918366,21
+Data analyst,Cloud and tooling,Yarn,5,98,0.05102040816326531,23
+Data analyst,Cloud and tooling,Vercel,5,98,0.05102040816326531,23
+Data analyst,Cloud and tooling,Supabase,5,98,0.05102040816326531,23
+Data analyst,Cloud and tooling,Oracle Cloud Infrastructure (OCI),5,98,0.05102040816326531,23
+Data analyst,Cloud and tooling,pnpm,5,98,0.05102040816326531,23
+Data analyst,Cloud and tooling,Scaleway,4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,"Other, please specify",4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,Hetzner Cloud,4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,Cargo,4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,Chocolatey,4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,Pacman,4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,Fly.io,4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,Ansible,4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,Heroku,4,98,0.04081632653061224,28
+Data analyst,Cloud and tooling,Terraform,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,Ninja,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,Poetry,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,Composer,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,CMake,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,Rancher,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,Netlify,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,Webpack,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,OpenShift,3,98,0.030612244897959183,37
+Data analyst,Cloud and tooling,Helm,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,Render,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,RubyGems / Bundler,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,Railway,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,MSBuild,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,Bazel,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,OVHcloud,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,Nix,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,IBM Cloud,2,98,0.02040816326530612,46
+Data analyst,Cloud and tooling,Pulumi,1,98,0.01020408163265306,55
+Data analyst,Cloud and tooling,OpenTofu,1,98,0.01020408163265306,55
+Data analyst,Cloud and tooling,Vultr,1,98,0.01020408163265306,55
+Data engineer,Language,Python,187,208,0.8990384615384616,1
+Data engineer,Language,SQL,178,208,0.8557692307692307,2
+Data engineer,Language,Bash/Shell (all shells),126,208,0.6057692307692307,3
+Data engineer,Language,JavaScript,81,208,0.3894230769230769,4
+Data engineer,Language,HTML/CSS,80,208,0.38461538461538464,5
+Data engineer,Language,PowerShell,66,208,0.3173076923076923,6
+Data engineer,Language,Java,46,208,0.22115384615384615,7
+Data engineer,Language,TypeScript,39,208,0.1875,8
+Data engineer,Language,"C#",33,208,0.15865384615384615,9
+Data engineer,Language,C++,31,208,0.14903846153846154,10
+Data engineer,Language,Go,25,208,0.1201923076923077,11
+Data engineer,Language,C,24,208,0.11538461538461539,12
+Data engineer,Language,PHP,24,208,0.11538461538461539,12
+Data engineer,Language,Scala,24,208,0.11538461538461539,12
+Data engineer,Language,R,23,208,0.11057692307692307,15
+Data engineer,Language,Rust,23,208,0.11057692307692307,15
+Data engineer,Language,VBA,22,208,0.10576923076923077,17
+Data engineer,Language,Lua,16,208,0.07692307692307693,18
+Data engineer,Language,MATLAB,12,208,0.057692307692307696,19
+Data engineer,Language,Perl,11,208,0.052884615384615384,20
+Data engineer,Language,"Other, please specify",10,208,0.04807692307692308,21
+Data engineer,Language,Assembly,9,208,0.04326923076923077,22
+Data engineer,Language,Lisp,8,208,0.038461538461538464,23
+Data engineer,Language,Nix,8,208,0.038461538461538464,23
+Data engineer,Language,Elixir,8,208,0.038461538461538464,23
+Data engineer,Language,Clojure,8,208,0.038461538461538464,23
+Data engineer,Language,Haskell,7,208,0.03365384615384615,27
+Data engineer,Language,GDScript,7,208,0.03365384615384615,27
+Data engineer,Language,Kotlin,7,208,0.03365384615384615,27
+Data engineer,Language,Ruby,7,208,0.03365384615384615,27
+Data engineer,Language,Visual Basic (.Net),7,208,0.03365384615384615,27
+Data engineer,Language,COBOL,6,208,0.028846153846153848,32
+Data engineer,Language,MicroPython,6,208,0.028846153846153848,32
+Data engineer,Language,Dart,6,208,0.028846153846153848,32
+Data engineer,Language,Fortran,5,208,0.02403846153846154,35
+Data engineer,Language,Delphi,5,208,0.02403846153846154,35
+Data engineer,Language,Groovy,5,208,0.02403846153846154,35
+Data engineer,Language,Swift,4,208,0.019230769230769232,38
+Data engineer,Language,OCaml,4,208,0.019230769230769232,38
+Data engineer,Language,Zig,4,208,0.019230769230769232,38
+Data engineer,Language,Solidity,4,208,0.019230769230769232,38
+Data engineer,Language,Gleam,4,208,0.019230769230769232,38
+Data engineer,Language,Julia,3,208,0.014423076923076924,43
+Data engineer,Language,Erlang,3,208,0.014423076923076924,43
+Data engineer,Language,Prolog,3,208,0.014423076923076924,43
+Data engineer,Language,Ada,3,208,0.014423076923076924,43
+Data engineer,Language,Objective-C,2,208,0.009615384615384616,47
+Data engineer,Language,"F#",2,208,0.009615384615384616,47
+Data engineer,Language,Mojo,2,208,0.009615384615384616,47
+AI/ML engineer,Cloud and tooling,pip,121,175,0.6914285714285714,1
+AI/ML engineer,Cloud and tooling,Docker / Docker Compose,116,175,0.6628571428571428,2
+AI/ML engineer,Cloud and tooling,uv,103,175,0.5885714285714285,3
+AI/ML engineer,Cloud and tooling,Amazon Web Services (AWS),89,175,0.5085714285714286,4
+AI/ML engineer,Cloud and tooling,npm,83,175,0.4742857142857143,5
+AI/ML engineer,Cloud and tooling,Kubernetes,63,175,0.36,6
+AI/ML engineer,Cloud and tooling,Homebrew,54,175,0.30857142857142855,7
+AI/ML engineer,Cloud and tooling,Google Cloud,51,175,0.2914285714285714,8
+AI/ML engineer,Cloud and tooling,Make,46,175,0.26285714285714284,9
+AI/ML engineer,Cloud and tooling,Microsoft Azure,44,175,0.25142857142857145,10
+AI/ML engineer,Cloud and tooling,Vite,41,175,0.2342857142857143,11
+AI/ML engineer,Cloud and tooling,Terraform,40,175,0.22857142857142856,12
+AI/ML engineer,Cloud and tooling,CMake,38,175,0.21714285714285714,13
+AI/ML engineer,Cloud and tooling,Cloudflare,38,175,0.21714285714285714,13
+AI/ML engineer,Cloud and tooling,Poetry,35,175,0.2,15
+AI/ML engineer,Cloud and tooling,Conda,35,175,0.2,15
+AI/ML engineer,Cloud and tooling,APT,32,175,0.18285714285714286,17
+AI/ML engineer,Cloud and tooling,Cargo,30,175,0.17142857142857143,18
+AI/ML engineer,Cloud and tooling,Yarn,29,175,0.1657142857142857,19
+AI/ML engineer,Cloud and tooling,pnpm,28,175,0.16,20
+AI/ML engineer,Cloud and tooling,Vercel,28,175,0.16,20
+AI/ML engineer,Cloud and tooling,Podman,23,175,0.13142857142857142,22
+AI/ML engineer,Cloud and tooling,Helm,22,175,0.12571428571428572,23
+AI/ML engineer,Cloud and tooling,Pacman,20,175,0.11428571428571428,24
+AI/ML engineer,Cloud and tooling,Winget,19,175,0.10857142857142857,25
+AI/ML engineer,Cloud and tooling,Chocolatey,18,175,0.10285714285714286,26
+AI/ML engineer,Cloud and tooling,Firebase,17,175,0.09714285714285714,27
+AI/ML engineer,Cloud and tooling,Bun,17,175,0.09714285714285714,27
+AI/ML engineer,Cloud and tooling,Ansible,17,175,0.09714285714285714,27
+AI/ML engineer,Cloud and tooling,Webpack,17,175,0.09714285714285714,27
+AI/ML engineer,Cloud and tooling,Supabase,16,175,0.09142857142857143,31
+AI/ML engineer,Cloud and tooling,Gradle,15,175,0.08571428571428572,32
+AI/ML engineer,Cloud and tooling,Bazel,14,175,0.08,33
+AI/ML engineer,Cloud and tooling,DigitalOcean,13,175,0.07428571428571429,34
+AI/ML engineer,Cloud and tooling,OpenShift,12,175,0.06857142857142857,35
+AI/ML engineer,Cloud and tooling,Nix,11,175,0.06285714285714286,36
+AI/ML engineer,Cloud and tooling,Maven,11,175,0.06285714285714286,36
+AI/ML engineer,Cloud and tooling,Railway,10,175,0.05714285714285714,38
+AI/ML engineer,Cloud and tooling,NuGet,10,175,0.05714285714285714,38
+AI/ML engineer,Cloud and tooling,IBM Cloud,10,175,0.05714285714285714,38
+AI/ML engineer,Cloud and tooling,Composer,9,175,0.05142857142857143,41
+AI/ML engineer,Cloud and tooling,Ninja,9,175,0.05142857142857143,41
+AI/ML engineer,Cloud and tooling,Rancher,9,175,0.05142857142857143,41
+AI/ML engineer,Cloud and tooling,Netlify,8,175,0.045714285714285714,44
+AI/ML engineer,Cloud and tooling,Fly.io,7,175,0.04,45
+AI/ML engineer,Cloud and tooling,Render,7,175,0.04,45
+AI/ML engineer,Cloud and tooling,Hetzner Cloud,7,175,0.04,45
+AI/ML engineer,Cloud and tooling,"Other, please specify",6,175,0.03428571428571429,48
+AI/ML engineer,Cloud and tooling,RubyGems / Bundler,5,175,0.02857142857142857,49
+AI/ML engineer,Cloud and tooling,Oracle Cloud Infrastructure (OCI),4,175,0.022857142857142857,50
+AI/ML engineer,Cloud and tooling,OpenTofu,4,175,0.022857142857142857,50
+AI/ML engineer,Cloud and tooling,Heroku,4,175,0.022857142857142857,50
+AI/ML engineer,Cloud and tooling,MSBuild,3,175,0.017142857142857144,53
+AI/ML engineer,Cloud and tooling,OVHcloud,2,175,0.011428571428571429,54
+AI/ML engineer,Cloud and tooling,Vultr,2,175,0.011428571428571429,54
+AI/ML engineer,Cloud and tooling,Scaleway,2,175,0.011428571428571429,54
+AI/ML engineer,Cloud and tooling,Pulumi,1,175,0.005714285714285714,57
+Data engineer,LLM vendor,OpenAI,143,192,0.7447916666666666,1
+Data engineer,LLM vendor,Anthropic,140,192,0.7291666666666666,2
+Data engineer,LLM vendor,Google AI,116,192,0.6041666666666666,3
+Data engineer,LLM vendor,Microsoft,62,192,0.3229166666666667,4
+Data engineer,LLM vendor,DeepSeek,36,192,0.1875,5
+Data engineer,LLM vendor,Databricks (DBRX),28,192,0.14583333333333334,6
+Data engineer,LLM vendor,Snowflake,23,192,0.11979166666666667,7
+Data engineer,LLM vendor,Mistral AI,23,192,0.11979166666666667,7
+Data engineer,LLM vendor,Alibaba Qwen,18,192,0.09375,9
+Data engineer,LLM vendor,xAI,16,192,0.08333333333333333,10
+Data engineer,LLM vendor,Meta AI,14,192,0.07291666666666667,11
+Data engineer,LLM vendor,Moonshot AI,6,192,0.03125,12
+Data engineer,LLM vendor,Zhipu AI,5,192,0.026041666666666668,13
+Data engineer,LLM vendor,"Other, please specify",3,192,0.015625,14
+Data engineer,LLM vendor,01.AI,2,192,0.010416666666666666,15
+Data engineer,LLM vendor,Black Forest Labs,2,192,0.010416666666666666,15
+Data engineer,LLM vendor,Guide Labs,1,192,0.005208333333333333,17
+Data engineer,LLM vendor,Stability AI,1,192,0.005208333333333333,17
+Data engineer,LLM vendor,Cascade,1,192,0.005208333333333333,17
+Data engineer,LLM vendor,Luel,1,192,0.005208333333333333,17
+Data engineer,LLM vendor,Cohere,1,192,0.005208333333333333,17
+Data engineer,LLM vendor,Voyage AI (MongoDB),1,192,0.005208333333333333,17
+Data engineer,LLM vendor,Reka,1,192,0.005208333333333333,17
+Data scientist,Database,PostgreSQL,60,127,0.47244094488188976,1
+Data scientist,Database,SQLite,47,127,0.3700787401574803,2
+Data scientist,Database,Microsoft SQL Server,36,127,0.28346456692913385,3
+Data scientist,Database,MySQL,33,127,0.25984251968503935,4
+Data scientist,Database,BigQuery,32,127,0.25196850393700787,5
+Data scientist,Database,DuckDB,29,127,0.2283464566929134,6
+Data scientist,Database,Databricks SQL,21,127,0.16535433070866143,7
+Data scientist,Database,Snowflake,16,127,0.12598425196850394,8
+Data scientist,Database,MongoDB,16,127,0.12598425196850394,8
+Data scientist,Database,Elasticsearch,14,127,0.11023622047244094,10
+Data scientist,Database,Redis,12,127,0.09448818897637795,11
+Data scientist,Database,Oracle,11,127,0.08661417322834646,12
+Data scientist,Database,Microsoft Access,10,127,0.07874015748031496,13
+Data scientist,Database,Supabase,8,127,0.06299212598425197,14
+Data scientist,Database,MariaDB,8,127,0.06299212598425197,14
+Data scientist,Database,Neo4J,6,127,0.047244094488188976,16
+Data scientist,Database,IBM DB2,6,127,0.047244094488188976,16
+Data scientist,Database,Cloud Firestore,5,127,0.03937007874015748,18
+Data scientist,Database,"Other, please specify",5,127,0.03937007874015748,18
+Data scientist,Database,Amazon Redshift,4,127,0.031496062992125984,20
+Data scientist,Database,Firebase Realtime Database,3,127,0.023622047244094488,21
+Data scientist,Database,H2,3,127,0.023622047244094488,21
+Data scientist,Database,Cosmos DB,3,127,0.023622047244094488,21
+Data scientist,Database,Clickhouse,3,127,0.023622047244094488,21
+Data scientist,Database,Dynamodb,3,127,0.023622047244094488,21
+Data scientist,Database,Cassandra,1,127,0.007874015748031496,26
+Data scientist,Database,InfluxDB,1,127,0.007874015748031496,26
+Data scientist,Language,Python,150,171,0.8771929824561403,1
+Data scientist,Language,SQL,112,171,0.6549707602339181,2
+Data scientist,Language,Bash/Shell (all shells),89,171,0.52046783625731,3
+Data scientist,Language,R,63,171,0.3684210526315789,4
+Data scientist,Language,HTML/CSS,61,171,0.3567251461988304,5
+Data scientist,Language,JavaScript,50,171,0.29239766081871343,6
+Data scientist,Language,PowerShell,39,171,0.22807017543859648,7
+Data scientist,Language,TypeScript,29,171,0.1695906432748538,8
+Data scientist,Language,C,26,171,0.15204678362573099,9
+Data scientist,Language,Java,25,171,0.14619883040935672,10
+Data scientist,Language,C++,24,171,0.14035087719298245,11
+Data scientist,Language,VBA,19,171,0.1111111111111111,12
+Data scientist,Language,Lua,16,171,0.0935672514619883,13
+Data scientist,Language,Go,15,171,0.08771929824561403,14
+Data scientist,Language,Rust,15,171,0.08771929824561403,14
+Data scientist,Language,MATLAB,15,171,0.08771929824561403,14
+Data scientist,Language,"C#",13,171,0.07602339181286549,17
+Data scientist,Language,PHP,11,171,0.06432748538011696,18
+Data scientist,Language,Julia,10,171,0.05847953216374269,19
+Data scientist,Language,Fortran,9,171,0.05263157894736842,20
+Data scientist,Language,MicroPython,7,171,0.04093567251461988,21
+Data scientist,Language,Visual Basic (.Net),6,171,0.03508771929824561,22
+Data scientist,Language,Ruby,6,171,0.03508771929824561,22
+Data scientist,Language,Kotlin,6,171,0.03508771929824561,22
+Data scientist,Language,"Other, please specify",6,171,0.03508771929824561,22
+Data scientist,Language,Groovy,6,171,0.03508771929824561,22
+Data scientist,Language,Perl,5,171,0.029239766081871343,27
+Data scientist,Language,Nix,5,171,0.029239766081871343,27
+Data scientist,Language,Lisp,5,171,0.029239766081871343,27
+Data scientist,Language,Dart,5,171,0.029239766081871343,27
+Data scientist,Language,Assembly,4,171,0.023391812865497075,31
+Data scientist,Language,Swift,4,171,0.023391812865497075,31
+Data scientist,Language,OCaml,4,171,0.023391812865497075,31
+Data scientist,Language,Ada,3,171,0.017543859649122806,34
+Data scientist,Language,"F#",3,171,0.017543859649122806,34
+Data scientist,Language,COBOL,3,171,0.017543859649122806,34
+Data scientist,Language,Elixir,2,171,0.011695906432748537,37
+Data scientist,Language,Erlang,2,171,0.011695906432748537,37
+Data scientist,Language,Mojo,2,171,0.011695906432748537,37
+Data scientist,Language,GDScript,2,171,0.011695906432748537,37
+Data scientist,Language,Clojure,2,171,0.011695906432748537,37
+Data scientist,Language,Zig,2,171,0.011695906432748537,37
+Data scientist,Language,Scala,1,171,0.005847953216374269,43
+Data scientist,Language,Haskell,1,171,0.005847953216374269,43
+Data scientist,Language,Delphi,1,171,0.005847953216374269,43
+Data scientist,Language,Solidity,1,171,0.005847953216374269,43
+Data scientist,Language,Gleam,1,171,0.005847953216374269,43
+Other role,LLM vendor,OpenAI,3161,4111,0.7689126733154951,1
+Other role,LLM vendor,Anthropic,3003,4111,0.7304792021405984,2
+Other role,LLM vendor,Google AI,2474,4111,0.6018000486499635,3
+Other role,LLM vendor,Microsoft,1200,4111,0.2918997810751642,4
+Other role,LLM vendor,DeepSeek,895,4111,0.21770858671855997,5
+Other role,LLM vendor,Mistral AI,504,4111,0.12259790805156896,6
+Other role,LLM vendor,Alibaba Qwen,491,4111,0.11943566042325468,7
+Other role,LLM vendor,xAI,352,4111,0.08562393578204816,8
+Other role,LLM vendor,Meta AI,352,4111,0.08562393578204816,8
+Other role,LLM vendor,"Other, please specify",211,4111,0.05132571150571637,10
+Other role,LLM vendor,Moonshot AI,186,4111,0.04524446606665045,11
+Other role,LLM vendor,Zhipu AI,120,4111,0.029189978107516418,12
+Other role,LLM vendor,Snowflake,105,4111,0.025541230844076866,13
+Other role,LLM vendor,Databricks (DBRX),85,4111,0.02067623449282413,14
+Other role,LLM vendor,Cohere,60,4111,0.014594989053758209,15
+Other role,LLM vendor,Black Forest Labs,58,4111,0.014108489418632936,16
+Other role,LLM vendor,Stability AI,54,4111,0.01313549014838239,17
+Other role,LLM vendor,Voyage AI (MongoDB),51,4111,0.012405740695694478,18
+Other role,LLM vendor,Cascade,38,4111,0.009243493067380199,19
+Other role,LLM vendor,01.AI,30,4111,0.0072974945268791044,20
+Other role,LLM vendor,Luel,27,4111,0.006567745074191195,21
+Other role,LLM vendor,Reka,26,4111,0.006324495256628557,22
+Other role,LLM vendor,Guide Labs,25,4111,0.006081245439065921,23
+AI/ML engineer,Language,Python,191,199,0.9597989949748744,1
+AI/ML engineer,Language,SQL,119,199,0.5979899497487438,2
+AI/ML engineer,Language,Bash/Shell (all shells),108,199,0.542713567839196,3
+AI/ML engineer,Language,JavaScript,107,199,0.5376884422110553,4
+AI/ML engineer,Language,HTML/CSS,96,199,0.4824120603015075,5
+AI/ML engineer,Language,TypeScript,80,199,0.4020100502512563,6
+AI/ML engineer,Language,C++,63,199,0.3165829145728643,7
+AI/ML engineer,Language,Rust,46,199,0.23115577889447236,8
+AI/ML engineer,Language,Go,45,199,0.22613065326633167,9
+AI/ML engineer,Language,C,43,199,0.21608040201005024,10
+AI/ML engineer,Language,Java,41,199,0.20603015075376885,11
+AI/ML engineer,Language,PowerShell,40,199,0.20100502512562815,12
+AI/ML engineer,Language,"C#",31,199,0.15577889447236182,13
+AI/ML engineer,Language,Lua,20,199,0.10050251256281408,14
+AI/ML engineer,Language,PHP,19,199,0.09547738693467336,15
+AI/ML engineer,Language,Kotlin,17,199,0.08542713567839195,16
+AI/ML engineer,Language,MATLAB,12,199,0.06030150753768844,17
+AI/ML engineer,Language,Swift,11,199,0.05527638190954774,18
+AI/ML engineer,Language,Nix,11,199,0.05527638190954774,18
+AI/ML engineer,Language,R,11,199,0.05527638190954774,18
+AI/ML engineer,Language,MicroPython,11,199,0.05527638190954774,18
+AI/ML engineer,Language,"Other, please specify",10,199,0.05025125628140704,22
+AI/ML engineer,Language,Zig,10,199,0.05025125628140704,22
+AI/ML engineer,Language,Assembly,9,199,0.04522613065326633,24
+AI/ML engineer,Language,GDScript,9,199,0.04522613065326633,24
+AI/ML engineer,Language,Dart,8,199,0.04020100502512563,26
+AI/ML engineer,Language,Ruby,8,199,0.04020100502512563,26
+AI/ML engineer,Language,VBA,8,199,0.04020100502512563,26
+AI/ML engineer,Language,Julia,7,199,0.035175879396984924,29
+AI/ML engineer,Language,Visual Basic (.Net),7,199,0.035175879396984924,29
+AI/ML engineer,Language,Fortran,7,199,0.035175879396984924,29
+AI/ML engineer,Language,Scala,6,199,0.03015075376884422,32
+AI/ML engineer,Language,Lisp,5,199,0.02512562814070352,33
+AI/ML engineer,Language,Groovy,5,199,0.02512562814070352,33
+AI/ML engineer,Language,Delphi,5,199,0.02512562814070352,33
+AI/ML engineer,Language,Mojo,4,199,0.020100502512562814,36
+AI/ML engineer,Language,Perl,4,199,0.020100502512562814,36
+AI/ML engineer,Language,Objective-C,4,199,0.020100502512562814,36
+AI/ML engineer,Language,Haskell,3,199,0.01507537688442211,39
+AI/ML engineer,Language,Elixir,3,199,0.01507537688442211,39
+AI/ML engineer,Language,Ada,3,199,0.01507537688442211,39
+AI/ML engineer,Language,Solidity,3,199,0.01507537688442211,39
+AI/ML engineer,Language,COBOL,2,199,0.010050251256281407,43
+AI/ML engineer,Language,"F#",2,199,0.010050251256281407,43
+AI/ML engineer,Language,Prolog,2,199,0.010050251256281407,43
+AI/ML engineer,Language,Gleam,2,199,0.010050251256281407,43
+AI/ML engineer,Language,Erlang,2,199,0.010050251256281407,43
+AI/ML engineer,Language,OCaml,2,199,0.010050251256281407,43
+Data analyst,LLM vendor,OpenAI,79,105,0.7523809523809524,1
+Data analyst,LLM vendor,Anthropic,72,105,0.6857142857142857,2
+Data analyst,LLM vendor,Google AI,67,105,0.638095238095238,3
+Data analyst,LLM vendor,Microsoft,44,105,0.41904761904761906,4
+Data analyst,LLM vendor,DeepSeek,21,105,0.2,5
+Data analyst,LLM vendor,Meta AI,11,105,0.10476190476190476,6
+Data analyst,LLM vendor,Alibaba Qwen,10,105,0.09523809523809523,7
+Data analyst,LLM vendor,Mistral AI,10,105,0.09523809523809523,7
+Data analyst,LLM vendor,Snowflake,8,105,0.0761904761904762,9
+Data analyst,LLM vendor,xAI,7,105,0.06666666666666667,10
+Data analyst,LLM vendor,Databricks (DBRX),5,105,0.047619047619047616,11
+Data analyst,LLM vendor,"Other, please specify",4,105,0.0380952380952381,12
+Data analyst,LLM vendor,Moonshot AI,2,105,0.01904761904761905,13
+Data analyst,LLM vendor,Zhipu AI,1,105,0.009523809523809525,14
+Data analyst,LLM vendor,Luel,1,105,0.009523809523809525,14
+Data analyst,LLM vendor,01.AI,1,105,0.009523809523809525,14
+Data analyst,LLM vendor,Cohere,1,105,0.009523809523809525,14
+Data analyst,LLM vendor,Stability AI,1,105,0.009523809523809525,14
+Data analyst,LLM vendor,Black Forest Labs,1,105,0.009523809523809525,14
+Data analyst,LLM vendor,Voyage AI (MongoDB),1,105,0.009523809523809525,14
+All respondents,Database,PostgreSQL,6983,11852,0.5891832602092474,1
+All respondents,Database,SQLite,5081,11852,0.4287040161997975,2
+All respondents,Database,MySQL,4235,11852,0.35732365845426933,3
+All respondents,Database,Redis,3414,11852,0.28805264934188324,4
+All respondents,Database,Microsoft SQL Server,3270,11852,0.27590280121498484,5
+All respondents,Database,MariaDB,2446,11852,0.20637867026662166,6
+All respondents,Database,MongoDB,2297,11852,0.19380695241309484,7
+All respondents,Database,Elasticsearch,1784,11852,0.15052311846101923,8
+All respondents,Database,Oracle,1133,11852,0.09559568005399932,9
+All respondents,Database,Dynamodb,1116,11852,0.0941613229834627,10
+All respondents,Database,Supabase,933,11852,0.07872089098886263,11
+All respondents,Database,BigQuery,809,11852,0.0682585217684779,12
+All respondents,Database,DuckDB,690,11852,0.058218022274721566,13
+All respondents,Database,Valkey,603,11852,0.050877489031387106,14
+All respondents,Database,"Other, please specify",584,11852,0.04927438407019912,15
+All respondents,Database,Cloud Firestore,582,11852,0.04910563617954775,16
+All respondents,Database,H2,564,11852,0.04758690516368545,17
+All respondents,Database,Snowflake,541,11852,0.04564630442119474,18
+All respondents,Database,Cosmos DB,513,11852,0.0432838339520756,19
+All respondents,Database,Databricks SQL,510,11852,0.043030712116098546,20
+All respondents,Database,Firebase Realtime Database,504,11852,0.042524468444144446,21
+All respondents,Database,Microsoft Access,483,11852,0.04075261559230509,22
+All respondents,Database,InfluxDB,432,11852,0.03644954438069524,23
+All respondents,Database,Clickhouse,428,11852,0.03611204859939251,24
+All respondents,Database,Neo4J,332,11852,0.0280121498481269,25
+All respondents,Database,Cassandra,300,11852,0.02531218359770503,26
+All respondents,Database,IBM DB2,269,11852,0.022696591292608842,27
+All respondents,Database,Amazon Redshift,268,11852,0.022612217347283158,28
+All respondents,Database,Pocketbase,128,11852,0.010799865001687479,29
+All respondents,Database,Cockroachdb,117,11852,0.009871751603104962,30
+All respondents,Database,Datomic,64,11852,0.005399932500843739,31
+Other role,Cloud and tooling,Docker / Docker Compose,2206,3682,0.5991309071156979,1
+Other role,Cloud and tooling,npm,1945,3682,0.5282455187398153,2
+Other role,Cloud and tooling,pip,1819,3682,0.4940249864204237,3
+Other role,Cloud and tooling,Amazon Web Services (AWS),1531,3682,0.4158066268332428,4
+Other role,Cloud and tooling,Kubernetes,1047,3682,0.28435632808256384,5
+Other role,Cloud and tooling,Cloudflare,1038,3682,0.28191200434546443,6
+Other role,Cloud and tooling,Homebrew,1027,3682,0.2789244975556763,7
+Other role,Cloud and tooling,Google Cloud,1015,3682,0.27566539923954375,8
+Other role,Cloud and tooling,Make,999,3682,0.2713199348180337,9
+Other role,Cloud and tooling,Microsoft Azure,969,3682,0.26317218902770234,10
+Other role,Cloud and tooling,uv,953,3682,0.25882672460619227,11
+Other role,Cloud and tooling,Vite,928,3682,0.25203693644758285,12
+Other role,Cloud and tooling,Terraform,842,3682,0.22868006518196632,13
+Other role,Cloud and tooling,APT,791,3682,0.21482889733840305,14
+Other role,Cloud and tooling,Cargo,708,3682,0.19228680065181966,15
+Other role,Cloud and tooling,CMake,683,3682,0.1854970124932102,16
+Other role,Cloud and tooling,pnpm,678,3682,0.18413905486148832,17
+Other role,Cloud and tooling,Ansible,630,3682,0.17110266159695817,18
+Other role,Cloud and tooling,NuGet,621,3682,0.16865833785985876,19
+Other role,Cloud and tooling,Podman,602,3682,0.1634980988593156,20
+Other role,Cloud and tooling,Maven,587,3682,0.15942422596414993,21
+Other role,Cloud and tooling,Helm,563,3682,0.15290602933188485,22
+Other role,Cloud and tooling,Yarn,560,3682,0.1520912547528517,23
+Other role,Cloud and tooling,Winget,534,3682,0.14502987506789788,24
+Other role,Cloud and tooling,Gradle,510,3682,0.1385116784356328,25
+Other role,Cloud and tooling,Webpack,485,3682,0.13172189027702336,26
+Other role,Cloud and tooling,Pacman,428,3682,0.11624117327539381,27
+Other role,Cloud and tooling,Chocolatey,424,3682,0.11515480717001629,28
+Other role,Cloud and tooling,Firebase,406,3682,0.11026615969581749,29
+Other role,Cloud and tooling,Vercel,405,3682,0.10999456816947312,30
+Other role,Cloud and tooling,MSBuild,403,3682,0.10945138511678436,31
+Other role,Cloud and tooling,DigitalOcean,374,3682,0.10157523085279739,32
+Other role,Cloud and tooling,Bun,348,3682,0.09451385116784357,33
+Other role,Cloud and tooling,Conda,334,3682,0.09071156979902227,34
+Other role,Cloud and tooling,Composer,331,3682,0.08989679521998914,35
+Other role,Cloud and tooling,Poetry,324,3682,0.08799565453557849,36
+Other role,Cloud and tooling,Hetzner Cloud,312,3682,0.08473655621944595,37
+Other role,Cloud and tooling,Supabase,278,3682,0.0755024443237371,38
+Other role,Cloud and tooling,Nix,271,3682,0.07360130363932646,39
+Other role,Cloud and tooling,Ninja,244,3682,0.06626833242802825,40
+Other role,Cloud and tooling,Netlify,228,3682,0.061922868006518195,41
+Other role,Cloud and tooling,OpenTofu,211,3682,0.05730581205866377,42
+Other role,Cloud and tooling,"Other, please specify",208,3682,0.056491037479630635,43
+Other role,Cloud and tooling,Rancher,181,3682,0.049158066268332426,44
+Other role,Cloud and tooling,OVHcloud,162,3682,0.043997827267789245,45
+Other role,Cloud and tooling,OpenShift,161,3682,0.043726235741444866,46
+Other role,Cloud and tooling,RubyGems / Bundler,160,3682,0.04345464421510049,47
+Other role,Cloud and tooling,Oracle Cloud Infrastructure (OCI),153,3682,0.041553503530689845,48
+Other role,Cloud and tooling,Heroku,139,3682,0.03775122216186855,49
+Other role,Cloud and tooling,Fly.io,123,3682,0.0334057577403585,50
+Other role,Cloud and tooling,Render,111,3682,0.030146659424225963,51
+Other role,Cloud and tooling,Railway,106,3682,0.028788701792504073,52
+Other role,Cloud and tooling,Bazel,104,3682,0.028245518739815317,53
+Other role,Cloud and tooling,Pulumi,100,3682,0.027159152634437807,54
+Other role,Cloud and tooling,Vultr,76,3682,0.020640956002172733,55
+Other role,Cloud and tooling,IBM Cloud,72,3682,0.01955458989679522,56
+Other role,Cloud and tooling,Scaleway,69,3682,0.018739815317762087,57
+All respondents,Language,JavaScript,8742,13924,0.6278368284975582,1
+All respondents,Language,SQL,8237,13924,0.5915685147945993,2
+All respondents,Language,HTML/CSS,8211,13924,0.5897012352772192,3
+All respondents,Language,Python,8182,13924,0.5876185004309107,4
+All respondents,Language,Bash/Shell (all shells),7231,13924,0.5193191611605861,5
+All respondents,Language,TypeScript,6169,13924,0.4430479747199081,6
+All respondents,Language,Java,3884,13924,0.278942832519391,7
+All respondents,Language,"C#",3818,13924,0.27420281528296464,8
+All respondents,Language,PowerShell,3472,13924,0.2493536340132146,9
+All respondents,Language,C++,3425,13924,0.24597816719333526,10
+All respondents,Language,C,3070,13924,0.22048261993679977,11
+All respondents,Language,Rust,2540,13924,0.18241884515943693,12
+All respondents,Language,PHP,2490,13924,0.17882792301062914,13
+All respondents,Language,Go,2328,13924,0.1671933352484918,14
+All respondents,Language,Kotlin,1524,13924,0.10945130709566217,15
+All respondents,Language,Lua,1327,13924,0.09530307382935937,16
+All respondents,Language,Assembly,1019,13924,0.07318299339270325,17
+All respondents,Language,Swift,827,13924,0.05939385234128124,18
+All respondents,Language,"Other, please specify",824,13924,0.05917839701235277,19
+All respondents,Language,Ruby,823,13924,0.059106578569376615,20
+All respondents,Language,Dart,694,13924,0.049841999425452456,21
+All respondents,Language,R,639,13924,0.04589198506176386,22
+All respondents,Language,Nix,623,13924,0.04474288997414536,23
+All respondents,Language,GDScript,571,13924,0.04100833093938523,24
+All respondents,Language,Visual Basic (.Net),557,13924,0.04000287273771905,25
+All respondents,Language,VBA,551,13924,0.039571962079862105,26
+All respondents,Language,Groovy,541,13924,0.03885377765010055,27
+All respondents,Language,Perl,538,13924,0.03863832232117208,28
+All respondents,Language,MATLAB,513,13924,0.03684286124676817,29
+All respondents,Language,Zig,398,13924,0.028583740304510198,30
+All respondents,Language,MicroPython,384,13924,0.02757828210284401,31
+All respondents,Language,Lisp,367,13924,0.026357368572249355,32
+All respondents,Language,Elixir,366,13924,0.026285550129273198,33
+All respondents,Language,Objective-C,357,13924,0.02563918414248779,34
+All respondents,Language,Haskell,324,13924,0.023269175524274634,35
+All respondents,Language,Scala,309,13924,0.02219189887963229,36
+All respondents,Language,Delphi,266,13924,0.01910370583165757,37
+All respondents,Language,Fortran,239,13924,0.01716460787130135,38
+All respondents,Language,Erlang,218,13924,0.01565642056880207,39
+All respondents,Language,Julia,210,13924,0.015081873024992818,40
+All respondents,Language,Clojure,187,13924,0.013430048836541223,41
+All respondents,Language,Gleam,176,13924,0.012640045963803505,42
+All respondents,Language,"F#",172,13924,0.01235277219189888,43
+All respondents,Language,Ada,172,13924,0.01235277219189888,43
+All respondents,Language,OCaml,165,13924,0.011850043091065786,45
+All respondents,Language,COBOL,150,13924,0.010772766446423441,46
+All respondents,Language,Prolog,129,13924,0.00926457914392416,47
+All respondents,Language,Solidity,118,13924,0.00847457627118644,48
+All respondents,Language,Mojo,82,13924,0.005889112324044815,49
+Software developer,LLM vendor,Anthropic,5367,6863,0.7820195249890718,1
+Software developer,LLM vendor,OpenAI,5155,6863,0.7511292437709457,2
+Software developer,LLM vendor,Google AI,3585,6863,0.5223663121084074,3
+Software developer,LLM vendor,Microsoft,1731,6863,0.2522220603234737,4
+Software developer,LLM vendor,DeepSeek,1203,6863,0.17528777502549905,5
+Software developer,LLM vendor,Alibaba Qwen,614,6863,0.0894652484336296,6
+Software developer,LLM vendor,Mistral AI,572,6863,0.08334547573947253,7
+Software developer,LLM vendor,xAI,470,6863,0.06848317062509107,8
+Software developer,LLM vendor,Meta AI,331,6863,0.04822963718490456,9
+Software developer,LLM vendor,Moonshot AI,241,6863,0.03511583855456797,10
+Software developer,LLM vendor,"Other, please specify",236,6863,0.03438729418621594,11
+Software developer,LLM vendor,Zhipu AI,117,6863,0.017047938219437564,12
+Software developer,LLM vendor,Snowflake,81,6863,0.011802418767302928,13
+Software developer,LLM vendor,Databricks (DBRX),57,6863,0.008305405799213171,14
+Software developer,LLM vendor,Black Forest Labs,54,6863,0.007868279178201952,15
+Software developer,LLM vendor,Stability AI,43,6863,0.006265481567827481,16
+Software developer,LLM vendor,Cascade,40,6863,0.005828354946816261,17
+Software developer,LLM vendor,Cohere,39,6863,0.005682646073145854,18
+Software developer,LLM vendor,Voyage AI (MongoDB),36,6863,0.005245519452134635,19
+Software developer,LLM vendor,01.AI,23,6863,0.00335130409441935,20
+Software developer,LLM vendor,Guide Labs,13,6863,0.0018942153577152848,21
+Software developer,LLM vendor,Reka,12,6863,0.0017485064840448783,22
+Software developer,LLM vendor,Luel,12,6863,0.0017485064840448783,22
+All respondents,Cloud and tooling,Docker / Docker Compose,6440,10759,0.5985686402081978,1
+All respondents,Cloud and tooling,npm,5945,10759,0.5525606469002695,2
+All respondents,Cloud and tooling,pip,4587,10759,0.4263407379868017,3
+All respondents,Cloud and tooling,Amazon Web Services (AWS),4549,10759,0.4228088112278093,4
+All respondents,Cloud and tooling,Vite,3059,10759,0.28432010409889397,5
+All respondents,Cloud and tooling,Homebrew,2978,10759,0.2767915233757784,6
+All respondents,Cloud and tooling,Kubernetes,2836,10759,0.2635932707500697,7
+All respondents,Cloud and tooling,Microsoft Azure,2737,10759,0.25439167208848407,8
+All respondents,Cloud and tooling,Cloudflare,2680,10759,0.24909378194999535,9
+All respondents,Cloud and tooling,Google Cloud,2663,10759,0.24751370945255136,10
+All respondents,Cloud and tooling,uv,2534,10759,0.23552374756018218,11
+All respondents,Cloud and tooling,Make,2479,10759,0.2304117483037457,12
+All respondents,Cloud and tooling,pnpm,2065,10759,0.19193233571893298,13
+All respondents,Cloud and tooling,NuGet,2026,10759,0.1883074635189144,14
+All respondents,Cloud and tooling,Terraform,1998,10759,0.1857049911701831,15
+All respondents,Cloud and tooling,Yarn,1823,10759,0.1694395389906125,16
+All respondents,Cloud and tooling,APT,1811,10759,0.1683241936982991,17
+All respondents,Cloud and tooling,Cargo,1768,10759,0.16432753973417605,18
+All respondents,Cloud and tooling,Maven,1667,10759,0.15494005019053816,19
+All respondents,Cloud and tooling,CMake,1626,10759,0.15112928710846732,20
+All respondents,Cloud and tooling,Gradle,1611,10759,0.14973510549307556,21
+All respondents,Cloud and tooling,Webpack,1603,10759,0.14899154196486664,22
+All respondents,Cloud and tooling,Podman,1413,10759,0.13133190816990425,23
+All respondents,Cloud and tooling,Helm,1352,10759,0.1256622362673111,24
+All respondents,Cloud and tooling,Ansible,1302,10759,0.1210149642160052,25
+All respondents,Cloud and tooling,Winget,1300,10759,0.12082907333395297,26
+All respondents,Cloud and tooling,MSBuild,1286,10759,0.11952783715958733,27
+All respondents,Cloud and tooling,Firebase,1204,10759,0.11190631099544568,28
+All respondents,Cloud and tooling,Vercel,1166,10759,0.10837438423645321,29
+All respondents,Cloud and tooling,Chocolatey,1052,10759,0.09777860395947578,30
+All respondents,Cloud and tooling,DigitalOcean,1040,10759,0.09666325866716237,31
+All respondents,Cloud and tooling,Composer,1002,10759,0.0931313319081699,32
+All respondents,Cloud and tooling,Pacman,995,10759,0.09248071382098708,33
+All respondents,Cloud and tooling,Bun,949,10759,0.08820522353378567,34
+All respondents,Cloud and tooling,Hetzner Cloud,849,10759,0.0789106794311739,35
+All respondents,Cloud and tooling,Poetry,801,10759,0.07444929826192025,36
+All respondents,Cloud and tooling,Supabase,756,10759,0.07026675341574495,37
+All respondents,Cloud and tooling,Conda,721,10759,0.06701366297983084,38
+All respondents,Cloud and tooling,Nix,622,10759,0.05781206431824519,39
+All respondents,Cloud and tooling,Netlify,615,10759,0.05716144623106237,40
+All respondents,Cloud and tooling,Ninja,573,10759,0.05325773770796542,41
+All respondents,Cloud and tooling,RubyGems / Bundler,503,10759,0.04675155683613719,42
+All respondents,Cloud and tooling,Rancher,480,10759,0.04461381169253648,43
+All respondents,Cloud and tooling,"Other, please specify",467,10759,0.043405520959196954,44
+All respondents,Cloud and tooling,Heroku,397,10759,0.03689934008736871,45
+All respondents,Cloud and tooling,OpenTofu,388,10759,0.03606283111813365,46
+All respondents,Cloud and tooling,OVHcloud,361,10759,0.03355330421042848,47
+All respondents,Cloud and tooling,Fly.io,352,10759,0.03271679524119342,48
+All respondents,Cloud and tooling,OpenShift,345,10759,0.0320661771540106,49
+All respondents,Cloud and tooling,Render,330,10759,0.03067199553861883,50
+All respondents,Cloud and tooling,Oracle Cloud Infrastructure (OCI),308,10759,0.028627195836044242,51
+All respondents,Cloud and tooling,Bazel,291,10759,0.02704712333860024,52
+All respondents,Cloud and tooling,Railway,282,10759,0.02621061436936518,53
+All respondents,Cloud and tooling,Pulumi,218,10759,0.020262106143693653,54
+All respondents,Cloud and tooling,Vultr,170,10759,0.015800724974440003,55
+All respondents,Cloud and tooling,Scaleway,151,10759,0.014034761594943768,56
+All respondents,Cloud and tooling,IBM Cloud,145,10759,0.013477088948787063,57
+Other role,Database,PostgreSQL,2328,3880,0.6,1
+Other role,Database,SQLite,1870,3880,0.48195876288659795,2
+Other role,Database,MySQL,1427,3880,0.3677835051546392,3
+Other role,Database,Redis,1082,3880,0.2788659793814433,4
+Other role,Database,Microsoft SQL Server,1019,3880,0.26262886597938145,5
+Other role,Database,MariaDB,902,3880,0.23247422680412372,6
+Other role,Database,MongoDB,803,3880,0.20695876288659792,7
+Other role,Database,Elasticsearch,617,3880,0.15902061855670102,8
+Other role,Database,Dynamodb,413,3880,0.10644329896907216,9
+Other role,Database,Oracle,367,3880,0.09458762886597938,10
+Other role,Database,Supabase,346,3880,0.08917525773195877,11
+Other role,Database,BigQuery,308,3880,0.07938144329896907,12
+Other role,Database,DuckDB,270,3880,0.06958762886597938,13
+Other role,Database,Valkey,253,3880,0.06520618556701031,14
+Other role,Database,Microsoft Access,221,3880,0.05695876288659794,15
+Other role,Database,"Other, please specify",214,3880,0.05515463917525773,16
+Other role,Database,Cloud Firestore,213,3880,0.054896907216494845,17
+Other role,Database,Cosmos DB,202,3880,0.052061855670103095,18
+Other role,Database,Databricks SQL,192,3880,0.049484536082474224,19
+Other role,Database,InfluxDB,190,3880,0.04896907216494845,20
+Other role,Database,Firebase Realtime Database,188,3880,0.04845360824742268,21
+Other role,Database,Snowflake,178,3880,0.04587628865979381,22
+Other role,Database,H2,172,3880,0.0443298969072165,23
+Other role,Database,Clickhouse,164,3880,0.042268041237113405,24
+Other role,Database,Cassandra,140,3880,0.03608247422680412,25
+Other role,Database,Neo4J,129,3880,0.03324742268041237,26
+Other role,Database,Amazon Redshift,115,3880,0.029639175257731958,27
+Other role,Database,IBM DB2,104,3880,0.026804123711340205,28
+Other role,Database,Cockroachdb,61,3880,0.015721649484536082,29
+Other role,Database,Pocketbase,56,3880,0.01443298969072165,30
+Other role,Database,Datomic,36,3880,0.009278350515463918,31
+Software developer,Database,PostgreSQL,4259,7281,0.5849471226479879,1
+Software developer,Database,SQLite,2940,7281,0.403790688092295,2
+Software developer,Database,MySQL,2593,7281,0.3561323993956874,3
+Software developer,Database,Redis,2191,7281,0.30092020326878177,4
+Software developer,Database,Microsoft SQL Server,2035,7281,0.2794945749210273,5
+Software developer,Database,MariaDB,1447,7281,0.19873643730256832,6
+Software developer,Database,MongoDB,1359,7281,0.18665018541409148,7
+Software developer,Database,Elasticsearch,1072,7281,0.14723252300508172,8
+Software developer,Database,Oracle,677,7281,0.09298173327839583,9
+Software developer,Database,Dynamodb,638,7281,0.08762532619145721,10
+Software developer,Database,Supabase,531,7281,0.07292954264524104,11
+Software developer,Database,BigQuery,373,7281,0.05122922675456668,12
+Software developer,Database,H2,369,7281,0.05067985166872682,13
+Software developer,Database,Valkey,332,7281,0.045598132124708146,14
+Software developer,Database,Cloud Firestore,331,7281,0.04546078835324818,15
+Software developer,Database,"Other, please specify",329,7281,0.04518610081032825,16
+Software developer,Database,Firebase Realtime Database,286,7281,0.039280318637549785,17
+Software developer,Database,DuckDB,278,7281,0.03818156846587007,18
+Software developer,Database,Cosmos DB,266,7281,0.0365334432083505,19
+Software developer,Database,Snowflake,256,7281,0.03516000549375086,20
+Software developer,Database,Clickhouse,228,7281,0.031314379892871856,21
+Software developer,Database,InfluxDB,213,7281,0.029254223320972394,22
+Software developer,Database,Microsoft Access,193,7281,0.026507347891773107,23
+Software developer,Database,Databricks SQL,185,7281,0.025408597720093393,24
+Software developer,Database,Neo4J,164,7281,0.022524378519434143,25
+Software developer,Database,Cassandra,137,7281,0.01881609669001511,26
+Software developer,Database,IBM DB2,134,7281,0.018404065375635215,27
+Software developer,Database,Amazon Redshift,106,7281,0.014558439774756215,28
+Software developer,Database,Pocketbase,61,7281,0.008377970059057821,29
+Software developer,Database,Cockroachdb,46,7281,0.006317813487158357,30
+Software developer,Database,Datomic,21,7281,0.00288421920065925,31
+AI/ML engineer,LLM vendor,Anthropic,165,194,0.8505154639175257,1
+AI/ML engineer,LLM vendor,OpenAI,159,194,0.8195876288659794,2
+AI/ML engineer,LLM vendor,Google AI,137,194,0.7061855670103093,3
+AI/ML engineer,LLM vendor,DeepSeek,59,194,0.30412371134020616,4
+AI/ML engineer,LLM vendor,Microsoft,45,194,0.23195876288659795,5
+AI/ML engineer,LLM vendor,Alibaba Qwen,37,194,0.19072164948453607,6
+AI/ML engineer,LLM vendor,xAI,33,194,0.17010309278350516,7
+AI/ML engineer,LLM vendor,Meta AI,31,194,0.15979381443298968,8
+AI/ML engineer,LLM vendor,Mistral AI,25,194,0.12886597938144329,9
+AI/ML engineer,LLM vendor,Moonshot AI,22,194,0.1134020618556701,10
+AI/ML engineer,LLM vendor,"Other, please specify",14,194,0.07216494845360824,11
+AI/ML engineer,LLM vendor,Zhipu AI,11,194,0.05670103092783505,12
+AI/ML engineer,LLM vendor,Cohere,9,194,0.04639175257731959,13
+AI/ML engineer,LLM vendor,Databricks (DBRX),8,194,0.041237113402061855,14
+AI/ML engineer,LLM vendor,Snowflake,7,194,0.03608247422680412,15
+AI/ML engineer,LLM vendor,Black Forest Labs,4,194,0.020618556701030927,16
+AI/ML engineer,LLM vendor,Stability AI,2,194,0.010309278350515464,17
+AI/ML engineer,LLM vendor,Cascade,2,194,0.010309278350515464,17
+AI/ML engineer,LLM vendor,Voyage AI (MongoDB),1,194,0.005154639175257732,19
+Data analyst,Language,SQL,100,131,0.7633587786259542,1
+Data analyst,Language,Python,97,131,0.7404580152671756,2
+Data analyst,Language,JavaScript,67,131,0.5114503816793893,3
+Data analyst,Language,HTML/CSS,65,131,0.4961832061068702,4
+Data analyst,Language,PowerShell,59,131,0.45038167938931295,5
+Data analyst,Language,Bash/Shell (all shells),53,131,0.40458015267175573,6
+Data analyst,Language,R,38,131,0.2900763358778626,7
+Data analyst,Language,VBA,36,131,0.2748091603053435,8
+Data analyst,Language,Java,30,131,0.22900763358778625,9
+Data analyst,Language,"C#",28,131,0.21374045801526717,10
+Data analyst,Language,TypeScript,23,131,0.17557251908396945,11
+Data analyst,Language,C,18,131,0.13740458015267176,12
+Data analyst,Language,PHP,17,131,0.1297709923664122,13
+Data analyst,Language,"Other, please specify",16,131,0.12213740458015267,14
+Data analyst,Language,C++,14,131,0.10687022900763359,15
+Data analyst,Language,Rust,14,131,0.10687022900763359,15
+Data analyst,Language,Visual Basic (.Net),13,131,0.09923664122137404,17
+Data analyst,Language,Kotlin,12,131,0.0916030534351145,18
+Data analyst,Language,Lua,11,131,0.08396946564885496,19
+Data analyst,Language,Swift,11,131,0.08396946564885496,19
+Data analyst,Language,MATLAB,10,131,0.07633587786259542,21
+Data analyst,Language,Go,10,131,0.07633587786259542,21
+Data analyst,Language,Ruby,9,131,0.06870229007633588,23
+Data analyst,Language,Assembly,8,131,0.061068702290076333,24
+Data analyst,Language,Perl,8,131,0.061068702290076333,24
+Data analyst,Language,Objective-C,8,131,0.061068702290076333,24
+Data analyst,Language,Dart,7,131,0.05343511450381679,27
+Data analyst,Language,MicroPython,6,131,0.04580152671755725,28
+Data analyst,Language,Ada,5,131,0.03816793893129771,29
+Data analyst,Language,Lisp,5,131,0.03816793893129771,29
+Data analyst,Language,GDScript,5,131,0.03816793893129771,29
+Data analyst,Language,Zig,5,131,0.03816793893129771,29
+Data analyst,Language,Prolog,4,131,0.030534351145038167,33
+Data analyst,Language,Nix,4,131,0.030534351145038167,33
+Data analyst,Language,OCaml,4,131,0.030534351145038167,33
+Data analyst,Language,Delphi,4,131,0.030534351145038167,33
+Data analyst,Language,Groovy,4,131,0.030534351145038167,33
+Data analyst,Language,Haskell,4,131,0.030534351145038167,33
+Data analyst,Language,Scala,3,131,0.022900763358778626,39
+Data analyst,Language,Gleam,3,131,0.022900763358778626,39
+Data analyst,Language,Julia,3,131,0.022900763358778626,39
+Data analyst,Language,COBOL,3,131,0.022900763358778626,39
+Data analyst,Language,"F#",3,131,0.022900763358778626,39
+Data analyst,Language,Elixir,3,131,0.022900763358778626,39
+Data analyst,Language,Clojure,3,131,0.022900763358778626,39
+Data analyst,Language,Erlang,2,131,0.015267175572519083,46
+Data analyst,Language,Solidity,2,131,0.015267175572519083,46
+Data analyst,Language,Fortran,2,131,0.015267175572519083,46
+Data analyst,Language,Mojo,2,131,0.015267175572519083,46
+Data engineer,Cloud and tooling,pip,118,195,0.6051282051282051,1
+Data engineer,Cloud and tooling,Docker / Docker Compose,113,195,0.5794871794871795,2
+Data engineer,Cloud and tooling,Amazon Web Services (AWS),105,195,0.5384615384615384,3
+Data engineer,Cloud and tooling,uv,83,195,0.4256410256410256,4
+Data engineer,Cloud and tooling,Microsoft Azure,69,195,0.35384615384615387,5
+Data engineer,Cloud and tooling,Terraform,67,195,0.3435897435897436,6
+Data engineer,Cloud and tooling,Google Cloud,62,195,0.31794871794871793,7
+Data engineer,Cloud and tooling,npm,60,195,0.3076923076923077,8
+Data engineer,Cloud and tooling,Homebrew,56,195,0.28717948717948716,9
+Data engineer,Cloud and tooling,Kubernetes,53,195,0.2717948717948718,10
+Data engineer,Cloud and tooling,Cloudflare,39,195,0.2,11
+Data engineer,Cloud and tooling,Make,34,195,0.17435897435897435,12
+Data engineer,Cloud and tooling,Poetry,33,195,0.16923076923076924,13
+Data engineer,Cloud and tooling,Ansible,30,195,0.15384615384615385,14
+Data engineer,Cloud and tooling,APT,28,195,0.14358974358974358,15
+Data engineer,Cloud and tooling,Conda,26,195,0.13333333333333333,16
+Data engineer,Cloud and tooling,Maven,25,195,0.1282051282051282,17
+Data engineer,Cloud and tooling,Podman,22,195,0.11282051282051282,18
+Data engineer,Cloud and tooling,Vite,21,195,0.1076923076923077,19
+Data engineer,Cloud and tooling,CMake,21,195,0.1076923076923077,19
+Data engineer,Cloud and tooling,Cargo,20,195,0.10256410256410256,21
+Data engineer,Cloud and tooling,Hetzner Cloud,16,195,0.08205128205128205,22
+Data engineer,Cloud and tooling,Helm,16,195,0.08205128205128205,22
+Data engineer,Cloud and tooling,DigitalOcean,15,195,0.07692307692307693,24
+Data engineer,Cloud and tooling,NuGet,14,195,0.07179487179487179,25
+Data engineer,Cloud and tooling,Yarn,14,195,0.07179487179487179,25
+Data engineer,Cloud and tooling,MSBuild,14,195,0.07179487179487179,25
+Data engineer,Cloud and tooling,Composer,13,195,0.06666666666666667,28
+Data engineer,Cloud and tooling,Chocolatey,13,195,0.06666666666666667,28
+Data engineer,Cloud and tooling,pnpm,13,195,0.06666666666666667,28
+Data engineer,Cloud and tooling,Pacman,12,195,0.06153846153846154,31
+Data engineer,Cloud and tooling,Vercel,12,195,0.06153846153846154,31
+Data engineer,Cloud and tooling,Gradle,12,195,0.06153846153846154,31
+Data engineer,Cloud and tooling,Bun,11,195,0.05641025641025641,34
+Data engineer,Cloud and tooling,Winget,11,195,0.05641025641025641,34
+Data engineer,Cloud and tooling,Firebase,11,195,0.05641025641025641,34
+Data engineer,Cloud and tooling,Rancher,10,195,0.05128205128205128,37
+Data engineer,Cloud and tooling,Heroku,10,195,0.05128205128205128,37
+Data engineer,Cloud and tooling,Nix,10,195,0.05128205128205128,37
+Data engineer,Cloud and tooling,Ninja,9,195,0.046153846153846156,40
+Data engineer,Cloud and tooling,Supabase,9,195,0.046153846153846156,40
+Data engineer,Cloud and tooling,Fly.io,9,195,0.046153846153846156,40
+Data engineer,Cloud and tooling,OpenTofu,8,195,0.041025641025641026,43
+Data engineer,Cloud and tooling,Webpack,8,195,0.041025641025641026,43
+Data engineer,Cloud and tooling,OVHcloud,8,195,0.041025641025641026,43
+Data engineer,Cloud and tooling,Oracle Cloud Infrastructure (OCI),8,195,0.041025641025641026,43
+Data engineer,Cloud and tooling,OpenShift,7,195,0.035897435897435895,47
+Data engineer,Cloud and tooling,RubyGems / Bundler,7,195,0.035897435897435895,47
+Data engineer,Cloud and tooling,Netlify,6,195,0.03076923076923077,49
+Data engineer,Cloud and tooling,Pulumi,6,195,0.03076923076923077,49
+Data engineer,Cloud and tooling,Render,5,195,0.02564102564102564,51
+Data engineer,Cloud and tooling,IBM Cloud,5,195,0.02564102564102564,51
+Data engineer,Cloud and tooling,"Other, please specify",5,195,0.02564102564102564,51
+Data engineer,Cloud and tooling,Bazel,4,195,0.020512820512820513,54
+Data engineer,Cloud and tooling,Vultr,4,195,0.020512820512820513,54
+Data engineer,Cloud and tooling,Railway,3,195,0.015384615384615385,56
+Data engineer,Cloud and tooling,Scaleway,2,195,0.010256410256410256,57
+Data analyst,Database,Microsoft SQL Server,61,127,0.48031496062992124,1
+Data analyst,Database,PostgreSQL,55,127,0.4330708661417323,2
+Data analyst,Database,SQLite,49,127,0.3858267716535433,3
+Data analyst,Database,MySQL,47,127,0.3700787401574803,4
+Data analyst,Database,Microsoft Access,32,127,0.25196850393700787,5
+Data analyst,Database,Oracle,26,127,0.2047244094488189,6
+Data analyst,Database,Snowflake,22,127,0.1732283464566929,7
+Data analyst,Database,DuckDB,20,127,0.15748031496062992,8
+Data analyst,Database,MariaDB,20,127,0.15748031496062992,8
+Data analyst,Database,MongoDB,16,127,0.12598425196850394,10
+Data analyst,Database,BigQuery,14,127,0.11023622047244094,11
+Data analyst,Database,Databricks SQL,12,127,0.09448818897637795,12
+Data analyst,Database,Redis,11,127,0.08661417322834646,13
+Data analyst,Database,Elasticsearch,9,127,0.07086614173228346,14
+Data analyst,Database,IBM DB2,8,127,0.06299212598425197,15
+Data analyst,Database,Amazon Redshift,7,127,0.05511811023622047,16
+Data analyst,Database,Cosmos DB,7,127,0.05511811023622047,16
+Data analyst,Database,Firebase Realtime Database,7,127,0.05511811023622047,16
+Data analyst,Database,"Other, please specify",7,127,0.05511811023622047,16
+Data analyst,Database,Supabase,6,127,0.047244094488188976,20
+Data analyst,Database,Cloud Firestore,4,127,0.031496062992125984,21
+Data analyst,Database,Clickhouse,3,127,0.023622047244094488,22
+Data analyst,Database,Neo4J,3,127,0.023622047244094488,22
+Data analyst,Database,InfluxDB,3,127,0.023622047244094488,22
+Data analyst,Database,H2,3,127,0.023622047244094488,22
+Data analyst,Database,Dynamodb,2,127,0.015748031496062992,26
+Data analyst,Database,Cockroachdb,2,127,0.015748031496062992,26
+Data analyst,Database,Valkey,2,127,0.015748031496062992,26
+Data analyst,Database,Pocketbase,1,127,0.007874015748031496,29
+Data analyst,Database,Cassandra,1,127,0.007874015748031496,29
+Data analyst,Database,Datomic,1,127,0.007874015748031496,29

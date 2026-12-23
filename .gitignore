@@ -1,0 +1,16 @@
+.venv/
+.cache/
+.tmp/
+__pycache__/
+*.pyc
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+graphify-out/
+# local only
+.claude/
+CLAUDE.md
+.graphifyignore
+handoff/
+*.zip
+output/respondents.csv
